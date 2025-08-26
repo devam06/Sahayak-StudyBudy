@@ -36,8 +36,7 @@ with st.sidebar:
     reading_level = st.selectbox("Explanation level", ["neutral", "school", "undergrad", "expert"])
 
 st.markdown("### Paste study text")
-sample = ("भारत एक संघात्मक गणराज्य है। भारत की शासन व्यवस्था में विधानमंडल, कार्यपालिका और न्यायपालिका "
-          "तीन प्रमुख अंग हैं। संविधान देश का सर्वोच्च विधिक दस्तावेज़ है।")
+sample = ("Enter your text of any lingual here to get summary and study notes of it.\n\n")
 study_text = st.text_area("Input (any language)", value=sample, height=220, help="Paste notes, textbook paragraphs, or lecture text here.")
 
 col1, col2, col3 = st.columns([1,1,1])
